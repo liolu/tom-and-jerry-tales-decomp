@@ -1,5 +1,7 @@
 # Tom and Jerry Tales decompilation (EU)
 
+> **This game moved to [liolu/All-nds-decomp-games](https://github.com/liolu/All-nds-decomp-games/tree/main/games/T/tom-and-jerry-tales)** (`games/T/tom-and-jerry-tales`), with its whole history: every Nintendo DS decompilation in one repository, one game downloadable on its own (`python nds.py get tom-and-jerry-tales`). This repository is archived; issues and pull requests go there.
+
 <!-- bytematch:start -->
 [![Code](https://bytematch.dev/liolu/tom-and-jerry-tales-decomp.svg?label=Code&measure=matched_code_percent)](https://bytematch.dev/liolu/tom-and-jerry-tales-decomp) [![Data](https://bytematch.dev/liolu/tom-and-jerry-tales-decomp.svg?label=Data&measure=matched_data_percent)](https://bytematch.dev/liolu/tom-and-jerry-tales-decomp) [![Functions](https://bytematch.dev/liolu/tom-and-jerry-tales-decomp.svg?label=Functions&measure=matched_functions)](https://bytematch.dev/liolu/tom-and-jerry-tales-decomp)
 <!-- bytematch:end -->
